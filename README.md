@@ -33,7 +33,6 @@ This project bundles multiple physical links between switches into one logical l
 ## Technologies Used
 - EtherChannel (Layer 2 link aggregation)
 - PAgP and LACP
-- 802.1Q trunking `[remove if not used]`
 - Spanning tree behaviour with port-channels
 - Cisco 2960 switches
 
